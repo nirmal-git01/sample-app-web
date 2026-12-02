@@ -51,6 +51,17 @@ exports[`DrawerMenu should render correctly 1`] = `
             All Items
           </a>
           <a
+            class="bm-item menu-item"
+            data-test="wishlist-sidebar-link"
+            href="#"
+            id="wishlist_sidebar_link"
+            role="button"
+            style="display: block;"
+            tabindex="-1"
+          >
+            Wishlist
+          </a>
+          <a
             aria-controls="dynamic_catalog_submenu"
             aria-expanded="false"
             class="bm-item menu-item"
@@ -178,6 +189,17 @@ exports[`DrawerMenu should render correctly for a visual user 1`] = `
             tabindex="-1"
           >
             All Items
+          </a>
+          <a
+            class="bm-item menu-item"
+            data-test="wishlist-sidebar-link"
+            href="#"
+            id="wishlist_sidebar_link"
+            role="button"
+            style="display: block;"
+            tabindex="-1"
+          >
+            Wishlist
           </a>
           <a
             aria-controls="dynamic_catalog_submenu"

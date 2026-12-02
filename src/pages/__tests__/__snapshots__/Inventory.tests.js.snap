@@ -70,6 +70,17 @@ exports[`Inventory should render correctly 1`] = `
                       All Items
                     </a>
                     <a
+                      class="bm-item menu-item"
+                      data-test="wishlist-sidebar-link"
+                      href="#"
+                      id="wishlist_sidebar_link"
+                      role="button"
+                      style="display: block;"
+                      tabindex="-1"
+                    >
+                      Wishlist
+                    </a>
+                    <a
                       aria-controls="dynamic_catalog_submenu"
                       aria-expanded="false"
                       class="bm-item menu-item"
@@ -154,6 +165,33 @@ exports[`Inventory should render correctly 1`] = `
             >
               Swag Labs
             </div>
+          </div>
+          <div
+            class="wishlist_container"
+            id="wishlist_container"
+          >
+            <button
+              aria-label="Wishlist, empty"
+              class="wishlist_link"
+              data-test="wishlist-link"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-heart wishlist_icon"
+                data-icon="heart"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 512 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
           </div>
           <div
             class="shopping_cart_container"
@@ -291,14 +329,41 @@ exports[`Inventory should render correctly 1`] = `
                     >
                       $29.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-backpack"
-                      id="add-to-cart-sauce-labs-backpack"
-                      name="add-to-cart-sauce-labs-backpack"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Backpack to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-backpack"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-backpack"
+                        id="add-to-cart-sauce-labs-backpack"
+                        name="add-to-cart-sauce-labs-backpack"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -360,14 +425,41 @@ exports[`Inventory should render correctly 1`] = `
                     >
                       $9.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-bike-light"
-                      id="add-to-cart-sauce-labs-bike-light"
-                      name="add-to-cart-sauce-labs-bike-light"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Bike Light to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-bike-light"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-bike-light"
+                        id="add-to-cart-sauce-labs-bike-light"
+                        name="add-to-cart-sauce-labs-bike-light"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -429,14 +521,41 @@ exports[`Inventory should render correctly 1`] = `
                     >
                       $15.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-bolt-t-shirt"
-                      id="add-to-cart-sauce-labs-bolt-t-shirt"
-                      name="add-to-cart-sauce-labs-bolt-t-shirt"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Bolt T-Shirt to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-bolt-t-shirt"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-bolt-t-shirt"
+                        id="add-to-cart-sauce-labs-bolt-t-shirt"
+                        name="add-to-cart-sauce-labs-bolt-t-shirt"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -498,14 +617,41 @@ exports[`Inventory should render correctly 1`] = `
                     >
                       $49.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-fleece-jacket"
-                      id="add-to-cart-sauce-labs-fleece-jacket"
-                      name="add-to-cart-sauce-labs-fleece-jacket"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Fleece Jacket to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-fleece-jacket"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-fleece-jacket"
+                        id="add-to-cart-sauce-labs-fleece-jacket"
+                        name="add-to-cart-sauce-labs-fleece-jacket"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -567,14 +713,41 @@ exports[`Inventory should render correctly 1`] = `
                     >
                       $7.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-onesie"
-                      id="add-to-cart-sauce-labs-onesie"
-                      name="add-to-cart-sauce-labs-onesie"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Onesie to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-onesie"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-onesie"
+                        id="add-to-cart-sauce-labs-onesie"
+                        name="add-to-cart-sauce-labs-onesie"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -636,14 +809,41 @@ exports[`Inventory should render correctly 1`] = `
                     >
                       $15.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-test.allthethings()-t-shirt-(red)"
-                      id="add-to-cart-test.allthethings()-t-shirt-(red)"
-                      name="add-to-cart-test.allthethings()-t-shirt-(red)"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Test.allTheThings() T-Shirt (Red) to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-test.allthethings()-t-shirt-(red)"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-test.allthethings()-t-shirt-(red)"
+                        id="add-to-cart-test.allthethings()-t-shirt-(red)"
+                        name="add-to-cart-test.allthethings()-t-shirt-(red)"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -777,6 +977,17 @@ exports[`Inventory should render correctly for a problem user 1`] = `
                       All Items
                     </a>
                     <a
+                      class="bm-item menu-item"
+                      data-test="wishlist-sidebar-link"
+                      href="#"
+                      id="wishlist_sidebar_link"
+                      role="button"
+                      style="display: block;"
+                      tabindex="-1"
+                    >
+                      Wishlist
+                    </a>
+                    <a
                       aria-controls="dynamic_catalog_submenu"
                       aria-expanded="false"
                       class="bm-item menu-item"
@@ -861,6 +1072,33 @@ exports[`Inventory should render correctly for a problem user 1`] = `
             >
               Swag Labs
             </div>
+          </div>
+          <div
+            class="wishlist_container"
+            id="wishlist_container"
+          >
+            <button
+              aria-label="Wishlist, empty"
+              class="wishlist_link"
+              data-test="wishlist-link"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-heart wishlist_icon"
+                data-icon="heart"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 512 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
           </div>
           <div
             class="shopping_cart_container"
@@ -998,14 +1236,41 @@ exports[`Inventory should render correctly for a problem user 1`] = `
                     >
                       $29.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-backpack"
-                      id="add-to-cart-sauce-labs-backpack"
-                      name="add-to-cart-sauce-labs-backpack"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Backpack to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-backpack"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-backpack"
+                        id="add-to-cart-sauce-labs-backpack"
+                        name="add-to-cart-sauce-labs-backpack"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1067,14 +1332,41 @@ exports[`Inventory should render correctly for a problem user 1`] = `
                     >
                       $9.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-bike-light"
-                      id="add-to-cart-sauce-labs-bike-light"
-                      name="add-to-cart-sauce-labs-bike-light"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Bike Light to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-bike-light"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-bike-light"
+                        id="add-to-cart-sauce-labs-bike-light"
+                        name="add-to-cart-sauce-labs-bike-light"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1136,14 +1428,41 @@ exports[`Inventory should render correctly for a problem user 1`] = `
                     >
                       $15.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-bolt-t-shirt"
-                      id="add-to-cart-sauce-labs-bolt-t-shirt"
-                      name="add-to-cart-sauce-labs-bolt-t-shirt"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Bolt T-Shirt to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-bolt-t-shirt"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-bolt-t-shirt"
+                        id="add-to-cart-sauce-labs-bolt-t-shirt"
+                        name="add-to-cart-sauce-labs-bolt-t-shirt"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1205,14 +1524,41 @@ exports[`Inventory should render correctly for a problem user 1`] = `
                     >
                       $49.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-fleece-jacket"
-                      id="add-to-cart-sauce-labs-fleece-jacket"
-                      name="add-to-cart-sauce-labs-fleece-jacket"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Fleece Jacket to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-fleece-jacket"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-fleece-jacket"
+                        id="add-to-cart-sauce-labs-fleece-jacket"
+                        name="add-to-cart-sauce-labs-fleece-jacket"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1274,14 +1620,41 @@ exports[`Inventory should render correctly for a problem user 1`] = `
                     >
                       $7.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-onesie"
-                      id="add-to-cart-sauce-labs-onesie"
-                      name="add-to-cart-sauce-labs-onesie"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Onesie to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-onesie"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-onesie"
+                        id="add-to-cart-sauce-labs-onesie"
+                        name="add-to-cart-sauce-labs-onesie"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1343,14 +1716,41 @@ exports[`Inventory should render correctly for a problem user 1`] = `
                     >
                       $15.99
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-test.allthethings()-t-shirt-(red)"
-                      id="add-to-cart-test.allthethings()-t-shirt-(red)"
-                      name="add-to-cart-test.allthethings()-t-shirt-(red)"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Test.allTheThings() T-Shirt (Red) to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-test.allthethings()-t-shirt-(red)"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-test.allthethings()-t-shirt-(red)"
+                        id="add-to-cart-test.allthethings()-t-shirt-(red)"
+                        name="add-to-cart-test.allthethings()-t-shirt-(red)"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1484,6 +1884,17 @@ exports[`Inventory should render correctly for a visual user 1`] = `
                       All Items
                     </a>
                     <a
+                      class="bm-item menu-item"
+                      data-test="wishlist-sidebar-link"
+                      href="#"
+                      id="wishlist_sidebar_link"
+                      role="button"
+                      style="display: block;"
+                      tabindex="-1"
+                    >
+                      Wishlist
+                    </a>
+                    <a
                       aria-controls="dynamic_catalog_submenu"
                       aria-expanded="false"
                       class="bm-item menu-item"
@@ -1568,6 +1979,33 @@ exports[`Inventory should render correctly for a visual user 1`] = `
             >
               Swag Labs
             </div>
+          </div>
+          <div
+            class="wishlist_container"
+            id="wishlist_container"
+          >
+            <button
+              aria-label="Wishlist, empty"
+              class="wishlist_link"
+              data-test="wishlist-link"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-heart wishlist_icon"
+                data-icon="heart"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 512 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
           </div>
           <div
             class="shopping_cart_container visual_failure"
@@ -1705,14 +2143,41 @@ exports[`Inventory should render correctly for a visual user 1`] = `
                     >
                       $50
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-backpack"
-                      id="add-to-cart-sauce-labs-backpack"
-                      name="add-to-cart-sauce-labs-backpack"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Backpack to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-backpack"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-backpack"
+                        id="add-to-cart-sauce-labs-backpack"
+                        name="add-to-cart-sauce-labs-backpack"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1774,14 +2239,41 @@ exports[`Inventory should render correctly for a visual user 1`] = `
                     >
                       $50
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-bike-light"
-                      id="add-to-cart-sauce-labs-bike-light"
-                      name="add-to-cart-sauce-labs-bike-light"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Bike Light to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-bike-light"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-bike-light"
+                        id="add-to-cart-sauce-labs-bike-light"
+                        name="add-to-cart-sauce-labs-bike-light"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1843,14 +2335,41 @@ exports[`Inventory should render correctly for a visual user 1`] = `
                     >
                       $50
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-bolt-t-shirt"
-                      id="add-to-cart-sauce-labs-bolt-t-shirt"
-                      name="add-to-cart-sauce-labs-bolt-t-shirt"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Bolt T-Shirt to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-bolt-t-shirt"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-bolt-t-shirt"
+                        id="add-to-cart-sauce-labs-bolt-t-shirt"
+                        name="add-to-cart-sauce-labs-bolt-t-shirt"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1912,14 +2431,41 @@ exports[`Inventory should render correctly for a visual user 1`] = `
                     >
                       $50
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-fleece-jacket"
-                      id="add-to-cart-sauce-labs-fleece-jacket"
-                      name="add-to-cart-sauce-labs-fleece-jacket"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Fleece Jacket to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-fleece-jacket"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-fleece-jacket"
+                        id="add-to-cart-sauce-labs-fleece-jacket"
+                        name="add-to-cart-sauce-labs-fleece-jacket"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1981,14 +2527,41 @@ exports[`Inventory should render correctly for a visual user 1`] = `
                     >
                       $50
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory "
-                      data-test="add-to-cart-sauce-labs-onesie"
-                      id="add-to-cart-sauce-labs-onesie"
-                      name="add-to-cart-sauce-labs-onesie"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Sauce Labs Onesie to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-sauce-labs-onesie"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory "
+                        data-test="add-to-cart-sauce-labs-onesie"
+                        id="add-to-cart-sauce-labs-onesie"
+                        name="add-to-cart-sauce-labs-onesie"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -2050,14 +2623,41 @@ exports[`Inventory should render correctly for a visual user 1`] = `
                     >
                       $50
                     </div>
-                    <button
-                      class="btn btn_primary btn_small btn_inventory btn_inventory_misaligned"
-                      data-test="add-to-cart-test.allthethings()-t-shirt-(red)"
-                      id="add-to-cart-test.allthethings()-t-shirt-(red)"
-                      name="add-to-cart-test.allthethings()-t-shirt-(red)"
+                    <div
+                      class="pricebar_actions"
                     >
-                      Add to cart
-                    </button>
+                      <button
+                        aria-label="Add Test.allTheThings() T-Shirt (Red) to wishlist"
+                        aria-pressed="false"
+                        class="wishlist_toggle"
+                        data-test="wishlist-toggle-test.allthethings()-t-shirt-(red)"
+                        type="button"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="svg-inline--fa fa-heart"
+                          data-icon="heart"
+                          data-prefix="fas"
+                          focusable="false"
+                          role="img"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        class="btn btn_primary btn_small btn_inventory btn_inventory_misaligned"
+                        data-test="add-to-cart-test.allthethings()-t-shirt-(red)"
+                        id="add-to-cart-test.allthethings()-t-shirt-(red)"
+                        name="add-to-cart-test.allthethings()-t-shirt-(red)"
+                      >
+                        Add to cart
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>

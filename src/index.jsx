@@ -14,6 +14,7 @@ import Finish from "./pages/Finish";
 import Inventory from "./pages/Inventory";
 import InventoryItem from "./pages/InventoryItem";
 import Login from "./pages/Login";
+import WishlistPage from "./pages/Wishlist";
 import { ROUTES } from "./utils/Constants";
 import { currentUser } from "./utils/Credentials";
 import { ShoppingCart } from "./utils/shopping-cart";
@@ -58,6 +59,10 @@ const routing = (
         <Route
           path={ROUTES.CART}
           element={<PrivateRoute component={Cart} />}
+        />
+        <Route
+          path={ROUTES.WISHLIST}
+          element={<PrivateRoute component={WishlistPage} />}
         />
         <Route
           path={ROUTES.CHECKOUT_STEP_ONE}

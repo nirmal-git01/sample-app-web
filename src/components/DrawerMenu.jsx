@@ -66,6 +66,19 @@ const DrawerMenu = ({ history }) => {
         All Items
       </a>
       <a
+        id="wishlist_sidebar_link"
+        className="menu-item"
+        href="#"
+        onClick={(evt) => {
+          evt.preventDefault();
+          history.push(ROUTES.WISHLIST);
+        }}
+        data-test="wishlist-sidebar-link"
+        role="button"
+      >
+        Wishlist
+      </a>
+      <a
         id="dynamic_catalog_sidebar_link"
         className="menu-item"
         href="#"

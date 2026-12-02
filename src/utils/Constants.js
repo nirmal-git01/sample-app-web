@@ -14,6 +14,7 @@ export const ROUTES = {
   INVENTORY_LONG: "/inventory-long.html",
   INVENTORY_LIST: "/inventory-item.html",
   CART: "/cart.html",
+  WISHLIST: "/wishlist.html",
   CHECKOUT_STEP_ONE: "/checkout-step-one.html",
   CHECKOUT_STEP_TWO: "/checkout-step-two.html",
   CHECKOUT_COMPLETE: "/checkout-complete.html",
@@ -22,4 +23,5 @@ export const ROUTES = {
   DYNAMIC_CATALOG_SLIDER: "/dynamic-catalog-slider.html",
 };
 export const CART_CONTENTS = "cart-contents";
+export const WISHLIST_CONTENTS = "wishlist-contents";
 export const SESSION_USERNAME = "session-username";

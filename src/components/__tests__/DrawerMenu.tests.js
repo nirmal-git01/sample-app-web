@@ -46,6 +46,14 @@ describe("DrawerMenu", () => {
     expect(props.history.push).toHaveBeenCalledWith("/inventory.html");
   });
 
+  it("should be able to redirect to the wishlist page when clicking on the wishlist link", () => {
+    const { getByTestId } = render(<DrawerMenu.WrappedComponent {...props} />);
+    fireEvent.click(getByTestId("wishlist-sidebar-link"), {
+      preventDefault() {},
+    });
+    expect(props.history.push).toHaveBeenCalledWith("/wishlist.html");
+  });
+
   it("should be able to redirect to the login page when clicking on the logout link", () => {
     const removeCredentialsSpy = jest.spyOn(Credentials, "removeCredentials");
     removeCredentialsSpy.mockReturnValue(true);

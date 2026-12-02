@@ -34,6 +34,13 @@
   top: 10px;
   right: 20px;
 }
+.primary_header .wishlist_container {
+  height: 40px;
+  width: 40px;
+  position: absolute;
+  top: 10px;
+  right: 70px;
+}
 .primary_header .shopping_cart_container.visual_failure {
   height: 40px;
   width: 40px;

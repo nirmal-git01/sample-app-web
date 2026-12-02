@@ -7,6 +7,9 @@ import "./InventoryListItem.css";
 import { ROUTES } from "../utils/Constants";
 import Button, { BUTTON_SIZES, BUTTON_TYPES } from "./Button";
 import getImage from "../utils/imageLoader";
+import { Wishlist } from "../utils/wishlist";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faHeart } from "@fortawesome/free-solid-svg-icons";
 
 const InventoryListItem = (props) => {
   const {
@@ -20,7 +23,15 @@ const InventoryListItem = (props) => {
     price,
   } = props;
   const [itemInCart, setItemInCart] = useState(ShoppingCart.isItemInCart(id));
+  const [itemInWishlist, setItemInWishlist] = useState(
+    Wishlist.isItemInWishlist(id),
+  );
   const imgSrc = getImage(image_url);
+
+  const toggleWishlist = () => {
+    Wishlist.toggleItem(id);
+    setItemInWishlist(Wishlist.isItemInWishlist(id));
+  };
 
   /**
    * @TODO:
@@ -162,12 +173,32 @@ const InventoryListItem = (props) => {
           >
             ${price}
           </div>
-          <ButtonType
-            id={id}
-            itemInCart={itemInCart}
-            item={name}
-            missAlignButton={missAlignButton}
-          />
+          <div className="pricebar_actions">
+            <button
+              type="button"
+              className={`wishlist_toggle${
+                itemInWishlist ? " wishlist_toggle_active" : ""
+              }`}
+              onClick={toggleWishlist}
+              aria-pressed={itemInWishlist}
+              aria-label={
+                itemInWishlist
+                  ? `Remove ${name} from wishlist`
+                  : `Add ${name} to wishlist`
+              }
+              data-test={`wishlist-toggle-${name
+                .replace(/\s+/g, "-")
+                .toLowerCase()}`}
+            >
+              <FontAwesomeIcon icon={faHeart} />
+            </button>
+            <ButtonType
+              id={id}
+              itemInCart={itemInCart}
+              item={name}
+              missAlignButton={missAlignButton}
+            />
+          </div>
         </div>
       </div>
     </div>

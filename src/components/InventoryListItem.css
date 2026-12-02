@@ -60,6 +60,40 @@
   align-items: flex-end;
 }
 
+.pricebar_actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wishlist_toggle {
+  background: none;
+  border: 1px solid #ededed;
+  border-radius: 50%;
+  color: #8a8e96;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  height: 36px;
+  width: 36px;
+  padding: 0;
+  font-size: 16px;
+}
+.wishlist_toggle:hover {
+  border-color: #e2231a;
+  color: #e2231a;
+}
+.wishlist_toggle_active {
+  border-color: #e2231a;
+  color: #e2231a;
+}
+.wishlist_toggle:focus-visible {
+  outline: 2px solid #18583a;
+  outline-offset: 2px;
+}
+
 .inventory_item_price {
   border-top: 1px solid #ededed;
   color: #132322;
@@ -123,5 +157,13 @@
 
   .pricebar .btn {
     width: 100%;
+  }
+
+  .pricebar_actions {
+    width: 100%;
+  }
+  .pricebar_actions .btn {
+    flex: 1;
+    width: auto;
   }
 }

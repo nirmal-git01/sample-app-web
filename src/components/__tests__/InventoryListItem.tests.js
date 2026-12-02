@@ -2,6 +2,7 @@ import React from "react";
 import { render, fireEvent } from "@testing-library/react";
 import InventoryListItem from "../InventoryListItem";
 import * as Credentials from "../../utils/Credentials";
+import { Wishlist } from "../../utils/wishlist";
 
 let props;
 
@@ -54,6 +55,39 @@ describe("InventoryListItem", () => {
     fireEvent.click(getByTestId(`item-${props.id}-title-link`));
     expect(props.history.push).toHaveBeenCalledWith(
       `/inventory-item.html?id=${props.id}`,
+    );
+  });
+
+  it("should toggle the wishlist heart on and off", () => {
+    window.localStorage.clear();
+    const { getByTestId } = render(
+      <InventoryListItem.WrappedComponent {...props} />,
+    );
+    const heart = getByTestId("wishlist-toggle-swag-item-name");
+    expect(heart).toHaveAttribute("aria-pressed", "false");
+
+    fireEvent.click(heart);
+    expect(Wishlist.isItemInWishlist(props.id)).toBe(true);
+    expect(heart).toHaveAttribute("aria-pressed", "true");
+    expect(heart).toHaveAttribute(
+      "aria-label",
+      "Remove Swag Item name from wishlist",
+    );
+
+    fireEvent.click(heart);
+    expect(Wishlist.isItemInWishlist(props.id)).toBe(false);
+    expect(heart).toHaveAttribute("aria-pressed", "false");
+  });
+
+  it("should show the heart as active when the item is already in the wishlist", () => {
+    window.localStorage.clear();
+    Wishlist.addItem(props.id);
+    const { getByTestId } = render(
+      <InventoryListItem.WrappedComponent {...props} />,
+    );
+    expect(getByTestId("wishlist-toggle-swag-item-name")).toHaveAttribute(
+      "aria-pressed",
+      "true",
     );
   });
 

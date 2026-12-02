@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 import "./HeaderContainer.css";
 import DrawerMenu from "./DrawerMenu";
 import CartButton from "./CartButton";
+import WishlistButton from "./WishlistButton";
 import { isVisualUser } from "../utils/Credentials";
 
 const HeaderContainer = ({
@@ -64,6 +65,9 @@ const HeaderContainer = ({
         </div>
         <div className="header_label">
           <div className="app_logo">Swag Labs</div>
+        </div>
+        <div id="wishlist_container" className="wishlist_container">
+          <WishlistButton />
         </div>
         <div
           id="shopping_cart_container"
