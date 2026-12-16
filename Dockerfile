@@ -1,4 +1,4 @@
-FROM node:14
+FROM node:24.9.0
 
 # install sauce connect
 RUN curl -LO https://saucelabs.com/downloads/sc-4.8.2-linux.tar.gz
