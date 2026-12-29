@@ -220,6 +220,51 @@ exports[`Inventory should render correctly 1`] = `
         </div>
       </header>
       <div
+        class="inventory_toolbar"
+        data-test="inventory-toolbar"
+      >
+        <input
+          aria-label="Search products"
+          class="inventory_search"
+          data-test="inventory-search"
+          placeholder="Search products"
+          type="search"
+          value=""
+        />
+        <div
+          class="inventory_price_filter"
+        >
+          <input
+            aria-invalid="false"
+            aria-label="Minimum price"
+            class="inventory_price_input"
+            data-test="inventory-min-price"
+            inputmode="decimal"
+            placeholder="Min $"
+            type="text"
+            value=""
+          />
+          <input
+            aria-invalid="false"
+            aria-label="Maximum price"
+            class="inventory_price_input"
+            data-test="inventory-max-price"
+            inputmode="decimal"
+            placeholder="Max $"
+            type="text"
+            value=""
+          />
+        </div>
+        <button
+          class="inventory_clear_all"
+          data-test="inventory-clear-all"
+          disabled=""
+          type="button"
+        >
+          Clear all
+        </button>
+      </div>
+      <div
         id="inventory_container"
         role="main"
       >
@@ -927,6 +972,51 @@ exports[`Inventory should render correctly for a problem user 1`] = `
         </div>
       </header>
       <div
+        class="inventory_toolbar"
+        data-test="inventory-toolbar"
+      >
+        <input
+          aria-label="Search products"
+          class="inventory_search"
+          data-test="inventory-search"
+          placeholder="Search products"
+          type="search"
+          value=""
+        />
+        <div
+          class="inventory_price_filter"
+        >
+          <input
+            aria-invalid="false"
+            aria-label="Minimum price"
+            class="inventory_price_input"
+            data-test="inventory-min-price"
+            inputmode="decimal"
+            placeholder="Min $"
+            type="text"
+            value=""
+          />
+          <input
+            aria-invalid="false"
+            aria-label="Maximum price"
+            class="inventory_price_input"
+            data-test="inventory-max-price"
+            inputmode="decimal"
+            placeholder="Max $"
+            type="text"
+            value=""
+          />
+        </div>
+        <button
+          class="inventory_clear_all"
+          data-test="inventory-clear-all"
+          disabled=""
+          type="button"
+        >
+          Clear all
+        </button>
+      </div>
+      <div
         id="inventory_container"
         role="main"
       >
@@ -1633,6 +1723,51 @@ exports[`Inventory should render correctly for a visual user 1`] = `
           </div>
         </div>
       </header>
+      <div
+        class="inventory_toolbar"
+        data-test="inventory-toolbar"
+      >
+        <input
+          aria-label="Search products"
+          class="inventory_search"
+          data-test="inventory-search"
+          placeholder="Search products"
+          type="search"
+          value=""
+        />
+        <div
+          class="inventory_price_filter"
+        >
+          <input
+            aria-invalid="false"
+            aria-label="Minimum price"
+            class="inventory_price_input"
+            data-test="inventory-min-price"
+            inputmode="decimal"
+            placeholder="Min $"
+            type="text"
+            value=""
+          />
+          <input
+            aria-invalid="false"
+            aria-label="Maximum price"
+            class="inventory_price_input"
+            data-test="inventory-max-price"
+            inputmode="decimal"
+            placeholder="Max $"
+            type="text"
+            value=""
+          />
+        </div>
+        <button
+          class="inventory_clear_all"
+          data-test="inventory-clear-all"
+          disabled=""
+          type="button"
+        >
+          Clear all
+        </button>
+      </div>
       <div
         id="inventory_container"
         role="main"
