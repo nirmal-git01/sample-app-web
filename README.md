@@ -81,6 +81,10 @@ This website uses components which can be tested with Storybook. To run Storyboo
 This will open Storybook on [http://localhost:6006/](http://localhost:6006/). More information about Storybook can be 
 found [here](https://storybook.js.org/docs/react/get-started/introduction).
 
+### Lint
+`npm run lint` runs ESLint and reports violations without modifying files.
+`npm run lint:fix` applies auto-fixable fixes and reports the remaining issues.
+
 ## Test
 ### E2E
 The E2E suite lives in `test/e2e` (a separate npm project using WebdriverIO 9 + Chrome, driven by the bundled `chromedriver` package — no separate Selenium server or Java install needed). Install its dependencies once:
