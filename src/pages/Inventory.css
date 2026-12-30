@@ -22,3 +22,70 @@
   flex-flow: row wrap;
   padding: 0 15px 30px;
 }
+
+.inventory_toolbar {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: 10px;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.inventory_search {
+  flex: 1 1 240px;
+  min-width: 0;
+  padding: 8px 10px;
+  font-size: 16px;
+}
+
+.inventory_price_filter {
+  display: flex;
+  gap: 10px;
+}
+
+.inventory_price_input {
+  width: 90px;
+  padding: 8px 10px;
+  font-size: 16px;
+}
+
+.inventory_price_input[aria-invalid="true"] {
+  border-color: #e2231a;
+}
+
+.inventory_clear_all {
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.inventory_clear_all:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.inventory_filter_error {
+  flex-basis: 100%;
+  color: #e2231a;
+  font-size: 14px;
+}
+
+.inventory_empty {
+  text-align: center;
+  padding: 0 15px 30px;
+}
+
+@media (max-width: 600px) {
+  .inventory_toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .inventory_price_filter > input {
+    flex: 1 1 0;
+    width: auto;
+  }
+}
